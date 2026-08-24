@@ -169,8 +169,18 @@ public class MediCare {
                 age = input.nextInt();
                 input.nextLine();
 
+                do{
                 System.out.print("Gender: ");
                 gender = input.nextLine();
+
+                if (gender.equals("F") || gender.equals("M")) {
+
+                  System.out.print("Gender successfully captured.\n");
+                } else { 
+
+                  System.out.print("Error. Choose between F or M.\n");
+                }
+                } while(!(gender.equals("F") || gender.equals("M")));
 
                 System.out.print("Enter medical condition: ");
                 medCondition = input.nextLine();
